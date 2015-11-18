@@ -1,0 +1,6 @@
+Ο κώδικας όπου προέκυψε από την απαίτηση, υλοποίησης του βέλτιστου αλγορίθμου βασίζεται σε δύο συναρτήσεις ελέγχου του 7 segment LED dislay  και του RGB led. 
+
+
+Αρχικά η πρώτη συνάρτηση, δίνει την δυνατότητα να ελεγχθεί το Led Display με 4 εξόδους από τη πλακέτα  arduino,  αντί των 7 όπου είναι οι φυσικές άνοδοι του led display. Ο κώδικας χρησιμοποιώντας το δυαδικό σύστημα αρίθμησης, από το 0000 όπου είναι και το 0 φτάνει μέχρι και το 1001 όπου είναι και το 9. 
+
+[segment_control](https://github.com/ellak-monades-aristeias/CruiseCabinDigitalSignage/blob/master/Software/Source-Code/segment_control.ino)
